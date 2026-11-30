@@ -169,6 +169,47 @@ input[type=range]::-moz-range-thumb { width: 20px; height: 20px; border-radius: 
 @media (max-width: 760px) { .playing.full .live { display: none; } .playing .ttl { flex-wrap: wrap; gap: 8px; } .playing .ttl .bubble { flex: 1 1 100% !important; padding: 7px 13px; } .playing .ttl h2 { font-size: 18px; } }
 @media (max-height: 700px) { .playing.full .live { display: none; } }
 
+/* jornada */
+#nav button { position: relative; } #nav .dot { position: absolute; top: 8px; left: 34px; width: 11px; height: 11px; border-radius: 50%; background: #f2542d; border: 2px solid #fff; }
+.eyebrow { font-size: 13px; font-weight: 900; letter-spacing: .08em; text-transform: uppercase; color: var(--k); text-align: center; }
+.newch { display: grid; grid-template-columns: 60px minmax(0, 1fr) auto; gap: 14px; align-items: center; text-align: left; border: 2px solid var(--c); background: var(--soft); border-radius: 18px; padding: 10px 14px; box-shadow: 0 4px 0 color-mix(in srgb, var(--c) 55%, #fff); }
+.newch .av svg { width: 60px; height: 60px; } .newch small { display: block; font-size: 12.5px; font-weight: 900; letter-spacing: .06em; text-transform: uppercase; color: var(--k); } .newch b { font-size: 18px; font-weight: 900; }
+.guides { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.gd { border: 2px solid var(--line); border-radius: 18px; padding: 10px 10px 14px; display: flex; flex-direction: column; align-items: center; gap: 4px; box-shadow: 0 4px 0 var(--line); text-align: center; }
+.gd .gi svg { width: 130px; height: 134px; } .gd b { font-size: 19px; font-weight: 900; } .gd span:last-child { font-size: 13.5px; color: var(--mute); font-weight: 700; line-height: 1.3; }
+.gd.on, .gd:hover { border-color: var(--c); background: var(--soft); box-shadow: 0 4px 0 color-mix(in srgb, var(--c) 55%, #fff); }
+.unlock { position: relative; display: grid; place-items: center; height: 170px; } .unlock .m { width: 150px; position: relative; z-index: 1; }
+.burst { position: absolute; width: 190px; height: 190px; border-radius: 50%; background: repeating-conic-gradient(var(--soft) 0 12deg, #fff 12deg 24deg); animation: spin 14s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+.modal.wide { width: min(640px, 100%); padding: 18px; }
+.story { display: flex; flex-direction: column; gap: 12px; }
+.sy-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; } .sy-top .eyebrow { text-align: left; }
+.stage { position: relative; border-radius: 18px; overflow: hidden; aspect-ratio: 360 / 200; max-width: 100%; background: var(--wash); }
+.stage .scn { position: absolute; inset: 0; width: 100%; height: 100%; }
+.stage .who { position: absolute; left: 2%; bottom: -4%; width: 40%; animation: hop .5s ease-out; } .stage .who svg { width: 100%; height: auto; display: block; }
+.stage .say { position: absolute; right: 3%; top: 7%; width: 54%; background: #fff; border-radius: 16px; padding: 10px 13px; font-weight: 800; font-size: clamp(13px, 2.6vw, 16px); line-height: 1.3; box-shadow: 0 3px 0 #0002; animation: pop .35s ease-out; }
+.stage .say::after { content: ''; position: absolute; left: -9px; bottom: 16px; border: 10px solid transparent; border-right-color: #fff; border-left: 0; }
+.giftpop { position: absolute; inset: 0; display: grid; place-items: center; background: #ffffff8c; } .giftpop svg { width: 38%; height: auto; filter: drop-shadow(0 6px 0 #0002); animation: gift .7s cubic-bezier(.3, 1.6, .5, 1); }
+@keyframes hop { from { transform: translateY(14px); opacity: 0; } } @keyframes pop { from { transform: scale(.8); opacity: 0; } } @keyframes gift { from { transform: scale(.2) rotate(-30deg); opacity: 0; } }
+.narr { font-size: 17px; font-weight: 600; line-height: 1.5; text-wrap: pretty; }
+.sy-nav { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; } .sy-nav .row { flex: 1 1 260px; justify-content: flex-end; flex-wrap: nowrap; } .sy-nav .row .btn { flex: 0 1 auto; min-width: 0; padding-inline: 18px; }
+@media (max-width: 760px) { .sy-nav .row .btn { flex: 1 1 0; font-size: 13.5px; } }
+.pdots { display: flex; gap: 7px; } .pdots i { width: 10px; height: 10px; border-radius: 50%; background: var(--line); } .pdots i.on { background: var(--c); width: 26px; border-radius: 6px; }
+.jhead { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 18px; align-items: center; } .jhead .eyebrow { text-align: left; } .jhead .btn { margin-top: 10px; } .jav svg { width: 150px; height: auto; display: block; }
+.jbar { display: flex; align-items: center; gap: 12px; } .jbar .bar { height: 14px; }
+.jmap { position: relative; display: flex; flex-direction: column; align-items: center; gap: 16px; padding: 10px 0; background: radial-gradient(circle at 20% 10%, #fff7e0, transparent 60%), radial-gradient(circle at 80% 70%, var(--soft), transparent 55%); border-radius: 22px; }
+.jmap::before { content: ''; position: absolute; top: 20px; bottom: 20px; left: 50%; border-left: 4px dashed var(--line2); }
+.stop { position: relative; display: grid; grid-template-columns: 62px minmax(0, 1fr); gap: 12px; align-items: center; width: min(330px, 92%); text-align: left; transform: translateX(var(--x)); background: #fff; border: 2px solid var(--line); border-radius: 18px; padding: 8px 12px 8px 8px; box-shadow: 0 4px 0 var(--line); }
+.stop .pin { width: 62px; height: 62px; border-radius: 50%; display: grid; place-items: center; background: var(--wash); } .stop .pin svg { width: 40px; height: 40px; } .stop .pin b { font-size: 30px; color: #fff; }
+.stop small { display: block; font-size: 12px; font-weight: 800; color: var(--mute); } .stop b { display: block; font-size: 17px; font-weight: 900; line-height: 1.2; } .stop .txt > span { font-size: 13.5px; font-weight: 700; color: var(--mute); }
+.stop.new { border-color: var(--c); box-shadow: 0 4px 0 color-mix(in srgb, var(--c) 55%, #fff); } .stop.new .pin { background: var(--c); animation: bob 1.5s ease-in-out infinite; } .stop.new .txt > span { color: var(--k); }
+.stop.read .pin { background: #fff4d0; } .stop.lock { opacity: .75; } .stop.lock .pin { color: var(--mute); } .stop.lock .pin svg { width: 26px; height: 26px; }
+.bag { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+.bag .it { border: 2px solid var(--line); border-radius: 16px; padding: 10px 6px; display: flex; flex-direction: column; align-items: center; gap: 4px; text-align: center; font-size: 13px; font-weight: 800; line-height: 1.2; min-width: 0; }
+.bag .it svg { width: 46px; height: 46px; } .bag .empty { color: var(--mute); background: var(--wash); border-style: dashed; } .bag .q { width: 46px; height: 46px; display: grid; place-items: center; font-size: 26px; font-weight: 900; color: var(--line2); }
+@media (max-width: 760px) { .bag { grid-template-columns: repeat(2, minmax(0, 1fr)); } .jhead { grid-template-columns: 96px minmax(0, 1fr); gap: 12px; } .jav svg { width: 96px; } .stop { transform: none; } .gd .gi svg { width: 96px; height: 100px; } .modal.wide { padding: 14px; } .narr { font-size: 16px; } #nav .dot { left: 50%; margin-left: 8px; top: 2px; } }
+@media (prefers-reduced-motion: reduce) { .burst, .stop.new .pin, .stage .who, .stage .say, .giftpop svg { animation: none; } }
+
 /* resultado */
 .res { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 22px; align-items: center; }
 .res .m { width: 150px; }
@@ -598,14 +639,14 @@ if (typeof module !== 'undefined') module.exports = DSP;
 
 /* ===== Compositores que tocaram estes instrumentos ===== */
 const COMPOSERS = {
-  vivaldi:    { name: 'Vivaldi', inst: 'violin', years: '1678–1741', say: 'Ciao, eu sou Vivaldi!', fact: 'Antonio Vivaldi era um violinista brilhante e professor de violino em Veneza. Pelo cabelo ruivo e por ser sacerdote, ganhou o apelido de “padre ruivo”. É dele “As Quatro Estações”.' },
-  paganini:   { name: 'Paganini', inst: 'violin', years: '1782–1840', say: 'Eu sou Paganini!', fact: 'Niccolò Paganini foi o violinista mais famoso do seu tempo. Tocava tão bem que corriam lendas sobre ele. Escreveu os 24 Caprichos para violino solo.' },
-  dvorak:     { name: 'Dvořák', inst: 'viola', years: '1841–1904', say: 'Ahoj, eu sou Dvořák!', fact: 'Antonín Dvořák ganhou a vida como violista de orquestra em Praga por cerca de dez anos, antes de ficar famoso com a Sinfonia “Do Novo Mundo”.' },
-  mozart:     { name: 'Mozart', inst: 'viola', years: '1756–1791', say: 'Eu sou Mozart!', fact: 'Mozart tocava piano e violino, mas em quartetos gostava de ficar com a viola. Ele tocou música de câmara com Haydn em Viena.' },
-  villa:      { name: 'Villa-Lobos', inst: 'cello', years: '1887–1959', say: 'Oi, eu sou Villa-Lobos!', fact: 'Heitor Villa-Lobos aprendeu violoncelo com o pai e tocou em teatros e cinemas do Rio de Janeiro. A Bachianas Brasileiras nº 1 é para um conjunto só de violoncelos.' },
-  boccherini: { name: 'Boccherini', inst: 'cello', years: '1743–1805', say: 'Eu sou Boccherini!', fact: 'Luigi Boccherini era virtuose do violoncelo e filho de contrabaixista. Escreveu muitos quintetos com dois violoncelos.' },
-  bottesini:  { name: 'Bottesini', inst: 'bass', years: '1821–1889', say: 'Ciao, eu sou Bottesini!', fact: 'Giovanni Bottesini era chamado de “o Paganini do contrabaixo”. Também foi regente e dirigiu a estreia da ópera “Aida”, no Cairo.' },
-  dragonetti: { name: 'Dragonetti', inst: 'bass', years: '1763–1846', say: 'Eu sou Dragonetti!', fact: 'Domenico Dragonetti, de Veneza, impressionou Haydn e Beethoven com o contrabaixo e tocou em Londres por mais de cinquenta anos.' },
+  vivaldi:    { name: 'Vivaldi', tag: 'O padre ruivo de Veneza, das Quatro Estações.', inst: 'violin', years: '1678–1741', say: 'Ciao, eu sou Vivaldi!', fact: 'Antonio Vivaldi era um violinista brilhante e professor de violino em Veneza. Pelo cabelo ruivo e por ser sacerdote, ganhou o apelido de “padre ruivo”. É dele “As Quatro Estações”.' },
+  paganini:   { name: 'Paganini', tag: 'O violinista mais incrível do seu tempo.', inst: 'violin', years: '1782–1840', say: 'Eu sou Paganini!', fact: 'Niccolò Paganini foi o violinista mais famoso do seu tempo. Tocava tão bem que corriam lendas sobre ele. Escreveu os 24 Caprichos para violino solo.' },
+  dvorak:     { name: 'Dvořák', tag: 'Violista de orquestra em Praga, amava trens e pombos.', inst: 'viola', years: '1841–1904', say: 'Ahoj, eu sou Dvořák!', fact: 'Antonín Dvořák ganhou a vida como violista de orquestra em Praga por cerca de dez anos, antes de ficar famoso com a Sinfonia “Do Novo Mundo”.' },
+  mozart:     { name: 'Mozart', tag: 'Menino prodígio que, nos quartetos, preferia a viola.', inst: 'viola', years: '1756–1791', say: 'Eu sou Mozart!', fact: 'Mozart tocava piano e violino, mas em quartetos gostava de ficar com a viola. Ele tocou música de câmara com Haydn em Viena.' },
+  villa:      { name: 'Villa-Lobos', tag: 'O carioca que levou a música do Brasil ao mundo.', inst: 'cello', years: '1887–1959', say: 'Oi, eu sou Villa-Lobos!', fact: 'Heitor Villa-Lobos aprendeu violoncelo com o pai e tocou em teatros e cinemas do Rio de Janeiro. A Bachianas Brasileiras nº 1 é para um conjunto só de violoncelos.' },
+  boccherini: { name: 'Boccherini', tag: 'Virtuose italiano que viveu na corte da Espanha.', inst: 'cello', years: '1743–1805', say: 'Eu sou Boccherini!', fact: 'Luigi Boccherini era virtuose do violoncelo e filho de contrabaixista. Escreveu muitos quintetos com dois violoncelos.' },
+  bottesini:  { name: 'Bottesini', tag: 'O “Paganini do contrabaixo”, regente de Aida.', inst: 'bass', years: '1821–1889', say: 'Ciao, eu sou Bottesini!', fact: 'Giovanni Bottesini era chamado de “o Paganini do contrabaixo”. Também foi regente e dirigiu a estreia da ópera “Aida”, no Cairo.' },
+  dragonetti: { name: 'Dragonetti', tag: 'O contrabaixista que ganhou um abraço de Beethoven.', inst: 'bass', years: '1763–1846', say: 'Eu sou Dragonetti!', fact: 'Domenico Dragonetti, de Veneza, impressionou Haydn e Beethoven com o contrabaixo e tocou em Londres por mais de cinquenta anos.' },
 };
 const PAIR = { violin: ['vivaldi', 'paganini'], viola: ['dvorak', 'mozart'], cello: ['villa', 'boccherini'], bass: ['bottesini', 'dragonetti'] };
 
@@ -690,7 +731,284 @@ function composer(who, mood = 'happy', headOnly = false) {
     : `<g transform="translate(58 136) rotate(64) scale(1.02) translate(-20 -52)">${fiddleG(C.inst, I.c, I.k)}</g>` + `<path d="M52 132L92 92" stroke="${woodD}" stroke-width="3.500" stroke-linecap="round"/>` + hand(107, 113) + hand(50, 131);
   return `<svg viewBox="0 0 136 140" aria-hidden="true">${coat}${head}${inst}</svg>`;
 }
-const hero = (mood, second) => composer(PAIR[S.inst][second ? 1 : 0], mood);
+const guideOf = (inst = S.inst) => (S.guide && S.guide[inst]) || PAIR[inst][0];
+const hero = mood => composer(guideOf(), mood);
+
+/* ===== Jornada: a história do compositor, capítulo por capítulo =====
+   cada capítulo: t título · at lugar e ano · bg cenário · p páginas [narração, fala] · g lembrança [ícone, nome]
+   Fatos conferidos; o que é lenda vem como “contam que”. */
+const STORY = {
+  vivaldi: [
+    { t: 'Um bebê ruivo', at: 'Veneza, 1678', bg: 'canal', mood: 'happy', p: [
+      ['Veneza é uma cidade sobre a água: no lugar de ruas, canais; no lugar de carros, gôndolas. Foi lá que nasceu Antonio, um menino de cabelo cor de fogo.', 'Contam que, no dia em que nasci, a cidade inteira tremeu com um terremoto!'],
+      ['O pai, Giovanni Battista, era barbeiro e também violinista na Basílica de São Marcos. Entre um corte de cabelo e outro, ensinava violino ao filho.', 'Meu primeiro professor foi meu pai. Igualzinho a você, comecei pelas cordas soltas!']], g: ['gondola', 'Gôndola de Veneza'] },
+    { t: 'O padre ruivo', at: 'Veneza, 1703', bg: 'church', mood: 'play', p: [
+      ['Aos 25 anos, Antonio virou padre. Por causa do cabelo, a cidade inteira passou a chamá-lo de “il Prete Rosso”: o padre ruivo.', 'Um apelido desses não se esquece fácil, não é?'],
+      ['Ele tinha um aperto no peito que o deixava sem fôlego, e logo parou de rezar missas. Sobrou tempo para o que ele mais amava: música!', 'Fôlego me faltava. Ideias para o violino, nunca.']], g: ['bell', 'Sino de São Marcos'] },
+    { t: 'As meninas da Pietà', at: 'Ospedale della Pietà', bg: 'hall', mood: 'happy', p: [
+      ['No mesmo ano, ele virou professor de violino na Pietà, uma casa que cuidava de meninas órfãs. Ali, elas aprendiam música de verdade.', 'Minhas alunas eram tão boas que vinham viajantes de longe só para ouvi-las.'],
+      ['As meninas tocavam atrás de grades, e o público só ouvia o som. Para elas, Vivaldi escreveu centenas de peças, para quase todo instrumento.', 'Violino, viola, violoncelo, contrabaixo… e até bandolim!']], g: ['key', 'Chave da Pietà'] },
+    { t: 'Fábrica de concertos', at: 'Veneza, 1710', bg: 'study', mood: 'play', p: [
+      ['Vivaldi escrevia rápido. Muito rápido. Ao longo da vida, compôs mais de 500 concertos.', 'Dizem que eu escrevia um concerto mais depressa do que o copista conseguia copiar!'],
+      ['Num concerto, um solista conversa com a orquestra: ora um fala, ora o outro responde. Você já está aprendendo a ouvir essas conversas.', 'Na próxima lição, imagine que você é o solista.']], g: ['quill', 'Pena de compositor'] },
+    { t: 'As Quatro Estações', at: 'Veneza, 1725', bg: 'seasons', mood: 'wow', p: [
+      ['Na obra mais famosa dele, a música conta histórias: passarinhos, tempestade, gelo estalando e até um caçador.', 'Na Primavera, enquanto o pastor cochila, a viola faz o cachorro latindo: au-au, au-au!'],
+      ['Para cada estação, ele escreveu um poema dizendo o que a música mostrava. Era quase um desenho animado, só que feito de sons.', 'Feche os olhos e escute: dá para ver o verão, não dá?']], g: ['sun', 'Sol do verão'] },
+    { t: 'De cidade em cidade', at: 'Mântua e Roma, 1718', bg: 'palace', mood: 'happy', p: [
+      ['Vivaldi também escreveu óperas, histórias inteiras cantadas no palco. Para isso, viajou para Mântua, Roma e outras cidades.', 'Eu cuidava de tudo: da música, dos cantores e até da bilheteria!'],
+      ['Era um verdadeiro empresário da música. Nem sempre dava certo, mas ele nunca desistia.', 'Errou uma nota? Respire e siga. É assim no palco também.']], g: ['mask', 'Máscara de ópera'] },
+    { t: 'Um fã chamado Bach', at: 'Alemanha, 1714', bg: 'study', mood: 'wow', p: [
+      ['Lá na Alemanha, um jovem organista copiava as partituras de Vivaldi para aprender. O nome dele? Johann Sebastian Bach.', 'Bach transformou concertos meus em peças para cravo e órgão. Que honra!'],
+      ['A música viajava pela Europa em papel, copiada à mão, nota por nota.', 'Hoje é mais fácil: você estuda comigo pela tela.']], g: ['letter', 'Partitura copiada à mão'] },
+    { t: 'Redescoberto!', at: 'Viena, 1741 · Turim, 1926', bg: 'night', mood: 'happy', p: [
+      ['Já velho, Vivaldi foi para Viena e morreu por lá, quase esquecido. Por quase 200 anos, pouca gente tocou a música dele.', 'Mas uma boa música nunca se perde de vez…'],
+      ['No século XX, montes de manuscritos dele apareceram numa coleção que foi parar em Turim. O mundo redescobriu Vivaldi!', 'Agora a minha música vive de novo, e você faz parte dela. Bravo!']], g: ['star', 'Estrela de Vivaldi'] },
+  ],
+  paganini: [
+    { t: 'O menino do porto', at: 'Gênova, 1782', bg: 'harbor', mood: 'happy', p: [
+      ['Niccolò nasceu em Gênova, uma cidade de porto, cheia de navios. O pai trabalhava no porto e tocava bandolim nas horas vagas.', 'Comecei no bandolim e, aos sete anos, peguei o violino.'],
+      ['O pai era bravo e queria que o filho estudasse muito, horas e horas por dia.', 'Você não precisa estudar o dia inteiro. Um pouquinho todo dia faz milagre!']], g: ['ship', 'Navio de Gênova'] },
+    { t: 'O primeiro palco', at: 'Gênova, 1794', bg: 'church', mood: 'play', p: [
+      ['Ainda menino, Niccolò já se apresentava em igrejas e salões da cidade, e o público ficava de boca aberta.', 'O frio na barriga passa quando a música começa.'],
+      ['Ele inventava variações: pegava uma melodia conhecida e a enfeitava de mil jeitos diferentes.', 'Uma melodia simples já é um tesouro. Depois a gente enfeita.']], g: ['ticket', 'Ingresso do primeiro concerto'] },
+    { t: 'Nada a ensinar', at: 'Parma, 1795', bg: 'study', mood: 'wow', p: [
+      ['O pai o levou a Parma para ter aulas com um professor famoso, Alessandro Rolla.', 'Contam que Rolla me ouviu tocar e disse que não tinha mais nada para me ensinar!'],
+      ['Mesmo assim, Paganini continuou estudando sozinho, criando técnicas que ninguém usava.', 'O melhor professor é a curiosidade.']], g: ['tuningfork', 'Diapasão de Parma'] },
+    { t: 'Uma corda só', at: 'Lucca, 1805', bg: 'palace', mood: 'play', p: [
+      ['Em Lucca, ele foi músico da corte de Elisa, irmã de Napoleão Bonaparte.', 'Uma vez toquei uma sonata inteira numa corda só, a corda Sol!'],
+      ['A peça ganhou o nome de “Sonata Napoleão”. Paganini adorava um desafio.', 'Você já conhece a corda Sol? Imagine uma música inteira só nela.']], g: ['crown', 'Coroa de Lucca'] },
+    { t: 'Os 24 Caprichos', at: 'Milão, 1820', bg: 'study', mood: 'happy', p: [
+      ['Paganini publicou 24 Caprichos para violino sozinho, peças dificílimas e cheias de surpresas.', 'Escrevi para mostrar tudo o que um violino é capaz de fazer.'],
+      ['O último Capricho inspirou Liszt, Brahms e Rachmaninoff, que escreveram variações sobre ele.', 'Uma ideia boa vira semente para outras.']], g: ['scroll', 'Capricho nº 24'] },
+    { t: 'Diziam que era mágica', at: 'Itália, 1820', bg: 'night', mood: 'wow', p: [
+      ['Paganini era magro, de cabelos longos e dedos compridos. Tocava tão rápido que inventaram lendas sobre ele.', 'Diziam que eu tinha um feitiço. Meu segredo era outro: treino!'],
+      ['Hoje sabemos que a mão dele era muito flexível, e isso ajudava nas passagens mais esticadas.', 'Cada mão é diferente. Descubra o que a sua faz de melhor.']], g: ['moon', 'Lua da lenda'] },
+    { t: 'Paganinimania', at: 'Viena e Paris, 1828', bg: 'hall', mood: 'happy', p: [
+      ['Em Viena, os concertos dele viraram febre: chapéus, luvas e até comidas “à la Paganini”.', 'Fiquei mais famoso que muito rei!'],
+      ['Depois vieram Paris e Londres, salas lotadas e aplausos sem fim.', 'Imagine uma plateia inteira aplaudindo você. Vamos treinar para isso!']], g: ['medal', 'Medalha de Viena'] },
+    { t: 'O Canhão', at: 'Gênova, 1840', bg: 'harbor', mood: 'happy', p: [
+      ['O violino preferido dele era um Guarneri que ele chamava de “il Cannone”, o Canhão, pelo som poderoso.', 'Deixei o meu Canhão de presente para Gênova, a minha cidade.'],
+      ['O violino ainda existe e de vez em quando é tocado por jovens violinistas premiados.', 'Quem sabe um dia você não toca nele?']], g: ['violin', 'Il Cannone'] },
+  ],
+  dvorak: [
+    { t: 'Música na estalagem', at: 'Nelahozeves, 1841', bg: 'village', mood: 'happy', p: [
+      ['Antonín nasceu numa vila perto de Praga. O pai era açougueiro e tinha uma estalagem, onde sempre havia música e dança.', 'Eu tocava violino nas festas da vila. Que alegria!'],
+      ['Ali ele ouviu as danças e canções do povo tcheco, que depois iam aparecer em toda a sua música.', 'Guarde as músicas que você ouve em casa. Elas são um tesouro.']], g: ['house', 'Estalagem da vila'] },
+    { t: 'O professor Liehmann', at: 'Zlonice, 1853', bg: 'church', mood: 'play', p: [
+      ['Aos 12 anos, foi morar em Zlonice para aprender alemão. Lá encontrou um professor de música, Antonín Liehmann.', 'Ele me ensinou órgão, piano, teoria… e me fez sonhar com a música.'],
+      ['Liehmann percebeu o talento do menino e convenceu a família a deixá-lo estudar música.', 'Um bom professor muda uma vida.']], g: ['letter', 'Carta do professor'] },
+    { t: 'Rumo a Praga', at: 'Praga, 1857', bg: 'city', mood: 'happy', p: [
+      ['Antonín foi para a Escola de Órgão de Praga. Era pobre e, para pagar as contas, tocava em bandas e dava aulas.', 'Faltava dinheiro, mas sobrava vontade.'],
+      ['Praga era cheia de pontes, torres e música por todo lado.', 'Uma cidade inteira cantando!']], g: ['bridge', 'Ponte de Praga'] },
+    { t: 'O violista da orquestra', at: 'Teatro Provisório, 1862', bg: 'hall', mood: 'play', p: [
+      ['Por cerca de dez anos, Dvořák foi violista na orquestra do teatro de Praga. De vez em quando, quem regia era o famoso Smetana.', 'Da cadeira da viola eu ouvia tudo: violinos de um lado, violoncelos do outro.'],
+      ['É por isso que a viola tem partes lindas nas obras dele. Ele sabia como ela soa por dentro.', 'Viola é o coração da orquestra. Não deixe ninguém dizer o contrário!']], g: ['violin', 'Viola de orquestra'] },
+    { t: 'Um amigo chamado Brahms', at: 'Viena, 1877', bg: 'study', mood: 'wow', p: [
+      ['Dvořák mandou músicas para um concurso em Viena. Um dos jurados era Johannes Brahms, que adorou o que ouviu.', 'Brahms me apresentou ao editor dele. Isso mudou tudo!'],
+      ['Logo vieram as Danças Eslavas, um sucesso enorme. Gente do mundo todo queria tocar Dvořák.', 'Ajudar um colega é uma das coisas mais bonitas da música.']], g: ['medal', 'Prêmio de Viena'] },
+    { t: 'Trens e pombos', at: 'Praga, 1880', bg: 'train', mood: 'happy', p: [
+      ['Dvořák adorava trens. Ia até a estação só para vê-los passar e sabia os horários e as locomotivas de cor.', 'Os trens têm ritmo! Ouça: tchu-tchu, tchu-tchu…'],
+      ['Ele também criava pombos e passava horas cuidando deles.', 'Toda pessoa precisa de um passatempo. Qual é o seu?']], g: ['train', 'Trem de Praga'] },
+    { t: 'O Novo Mundo', at: 'Nova York e Iowa, 1893', bg: 'ship', mood: 'wow', p: [
+      ['Dvořák atravessou o oceano para dirigir um conservatório em Nova York. Nas férias, foi para Spillville, uma vila de imigrantes tchecos.', 'Ali escrevi o Quarteto “Americano”, com uma parte de viola que eu mesmo adoraria tocar.'],
+      ['Na América nasceu a Sinfonia “Do Novo Mundo”, uma das mais tocadas do planeta.', 'Um pedaço dela até foi para a Lua com os astronautas!']], g: ['ship', 'Navio para a América'] },
+    { t: 'Canção à Lua', at: 'Praga, 1901', bg: 'night', mood: 'happy', p: [
+      ['De volta a Praga, Dvořák escreveu a ópera “Rusalka”, sobre uma sereia apaixonada. A “Canção à Lua” é famosa até hoje.', 'Voltar para casa também é uma grande aventura.'],
+      ['Ele virou um herói do seu país e é lembrado como um dos maiores compositores tchecos.', 'E você chegou até aqui comigo. Bravo, violista!']], g: ['moon', 'Lua de Rusalka'] },
+  ],
+  mozart: [
+    { t: 'Uma família musical', at: 'Salzburgo, 1756', bg: 'village', mood: 'happy', p: [
+      ['Wolfgang nasceu em Salzburgo, cidade cercada de montanhas. O pai, Leopold, era violinista e escreveu um livro famoso sobre como tocar violino.', 'Em casa todo mundo tocava. Minha irmã Nannerl também era incrível!'],
+      ['Aos cinco anos, Wolfgang já inventava pequenas peças, e o pai as escrevia no papel.', 'Eu ainda nem sabia escrever direito, mas já compunha!']], g: ['house', 'Casa de Salzburgo'] },
+    { t: 'O menino e a imperatriz', at: 'Viena, 1762', bg: 'palace', mood: 'play', p: [
+      ['Aos seis anos, Wolfgang tocou para a imperatriz Maria Teresa no palácio de Schönbrunn.', 'Contam que, depois de tocar, pulei no colo dela e lhe dei um beijo!'],
+      ['Ele também fazia truques: tocava com o teclado coberto por um pano e adivinhava notas de ouvido.', 'Ouvido treinado é superpoder. Você está treinando o seu agora.']], g: ['crown', 'Coroa da imperatriz'] },
+    { t: 'A grande viagem', at: 'Paris e Londres, 1764', bg: 'ship', mood: 'happy', p: [
+      ['A família passou mais de três anos viajando de carruagem pela Europa: Munique, Paris, Londres…', 'Em Londres conheci Johann Christian Bach, filho do grande Bach. Ele virou meu amigo.'],
+      ['Com uns oito anos, Mozart escreveu suas primeiras sinfonias.', 'Sinfonia aos oito anos. E você, o que vai criar?']], g: ['map', 'Mapa da viagem'] },
+    { t: 'O segredo do Vaticano', at: 'Roma, 1770', bg: 'church', mood: 'wow', p: [
+      ['Na Capela Sistina, cantava-se um “Miserere” que não podia ser copiado. Era segredo!', 'Ouvi uma vez e escrevi tudo de memória em casa!'],
+      ['O Papa ficou tão impressionado que lhe deu uma medalha, a Ordem da Espora de Ouro.', 'Memória musical também se treina, nota por nota.']], g: ['key', 'Chave do segredo'] },
+    { t: 'Livre em Viena', at: 'Viena, 1781', bg: 'city', mood: 'happy', p: [
+      ['Mozart deixou o emprego em Salzburgo e foi tentar a sorte em Viena. Lá casou com Constanze.', 'Comprei um estorninho que cantava um tema do meu concerto para piano!'],
+      ['O passarinho errava uma nota, e Mozart achava graça. Ele adorava piadas e brincadeiras com palavras.', 'Música séria também pode ser divertida.']], g: ['bird', 'Estorninho cantor'] },
+    { t: 'Eu fico com a viola!', at: 'Viena, 1784', bg: 'hall', mood: 'play', p: [
+      ['Mozart tocava piano e violino, mas nos quartetos com os amigos preferia a viola. Num desses encontros, Haydn tocava violino.', 'Da viola eu ouço a harmonia toda acontecendo à minha volta.'],
+      ['Ele escreveu a Sinfonia Concertante para violino e viola, em que os dois solistas conversam como amigos.', 'Violino e viola de igual para igual. Gostei disso!']], g: ['violin', 'Viola de Mozart'] },
+    { t: 'A Flauta Mágica', at: 'Viena, 1791', bg: 'theater', mood: 'wow', p: [
+      ['Mozart escreveu óperas que fazem sucesso até hoje: As Bodas de Fígaro, Don Giovanni e A Flauta Mágica.', 'Na Flauta Mágica tem a Rainha da Noite, com notas agudíssimas!'],
+      ['Tem também o passarinheiro Papageno, todo coberto de penas.', 'Ópera é teatro, música e fantasia ao mesmo tempo.']], g: ['mask', 'Máscara de Papageno'] },
+    { t: 'Para sempre', at: 'Viena, 1791', bg: 'night', mood: 'happy', p: [
+      ['Mozart viveu só 35 anos, mas deixou mais de 600 obras.', 'Cada nota que você toca com carinho mantém a música viva.'],
+      ['Hoje, Mozart é tocado no mundo inteiro, todos os dias.', 'Você completou a jornada comigo. Bravíssimo!']], g: ['star', 'Estrela de Mozart'] },
+  ],
+  villa: [
+    { t: 'O menino Tuhú', at: 'Rio de Janeiro, 1887', bg: 'rio', mood: 'happy', p: [
+      ['Heitor nasceu no Rio de Janeiro. Em casa, todo mundo o chamava de Tuhú.', 'Meu pai adaptou uma viola para eu tocar como violoncelo, porque eu era pequeno!'],
+      ['O pai, Raul, era exigente: fazia o filho reconhecer notas, ritmos e até o som de objetos.', 'Treino de ouvido desde pequeno. Igualzinho a você!']], g: ['violin', 'O primeiro violoncelo'] },
+    { t: 'Com os chorões', at: 'Rio de Janeiro, 1903', bg: 'rio', mood: 'play', p: [
+      ['Adolescente, Villa-Lobos saía à noite para tocar violão com os chorões, músicos de choro nas rodas da cidade.', 'O violão era quase proibido em casa, mas eu dava um jeito.'],
+      ['Ali ele aprendeu os ritmos brasileiros que mais tarde iriam para suas grandes obras.', 'Roda de choro é escola de ritmo!']], g: ['guitar', 'Violão do choro'] },
+    { t: 'Viajando pelo Brasil', at: 'Brasil, 1905', bg: 'jungle', mood: 'wow', p: [
+      ['Villa-Lobos viajou pelo Brasil ouvindo música do povo: cantigas, danças e festas.', 'Eu adorava contar histórias dessas viagens… e às vezes aumentava um pouquinho!'],
+      ['Muitas aventuras que ele contava não dá para comprovar. Mas a música brasileira, essa ele ouviu de verdade.', 'Um bom contador de histórias também sabe ouvir.']], g: ['leaf', 'Folha da mata'] },
+    { t: 'Violoncelo no cinema', at: 'Rio de Janeiro, 1912', bg: 'theater', mood: 'play', p: [
+      ['No tempo do cinema mudo, os filmes eram acompanhados por músicos ao vivo. Villa-Lobos tocava violoncelo nessas orquestras.', 'Eu tocava olhando para a tela: perseguição, música rápida; beijo, música lenta!'],
+      ['Também tocava em cafés e teatros para ganhar a vida.', 'Todo trabalho com música ensina alguma coisa.']], g: ['ticket', 'Ingresso do cinema'] },
+    { t: 'Um pé de chinelo', at: 'São Paulo, 1922', bg: 'hall', mood: 'wow', p: [
+      ['Na Semana de Arte Moderna, Villa-Lobos subiu ao palco com um sapato num pé e um chinelo no outro.', 'Não era moda nem protesto: meu pé estava inchado!'],
+      ['O público achou que era provocação e vaiou, mas a música nova dele chamou muita atenção.', 'Coragem para mostrar o que é novo!']], g: ['shoe', 'O chinelo famoso'] },
+    { t: 'Paris, aí vou eu!', at: 'Paris, 1923', bg: 'ship', mood: 'happy', p: [
+      ['Villa-Lobos atravessou o oceano para Paris, a capital das artes.', 'Eu disse: não vim aprender, vim mostrar o que fiz!'],
+      ['Os concertos dele em Paris fizeram sucesso, e o mundo conheceu a música brasileira.', 'Tenha orgulho de onde você vem.']], g: ['ship', 'Navio para Paris'] },
+    { t: 'O coro gigante', at: 'Rio de Janeiro, 1940', bg: 'stadium', mood: 'play', p: [
+      ['Villa-Lobos queria que toda criança brasileira cantasse. Ele organizou o canto nas escolas.', 'Regi um coral de dezenas de milhares de vozes num estádio!'],
+      ['Imagine um estádio inteiro cantando junto, afinado.', 'Música em grupo é das coisas mais bonitas que existem.']], g: ['medal', 'Medalha do coral'] },
+    { t: 'Bachianas Brasileiras', at: 'Rio de Janeiro, 1930–1945', bg: 'night', mood: 'happy', p: [
+      ['Villa-Lobos misturou a música de Bach com a música do Brasil nas Bachianas Brasileiras. A nº 1 é só para violoncelos!', 'Uma orquestra inteira de violoncelos. O meu sonho!'],
+      ['Na nº 2 tem o “Trenzinho do Caipira”, que imita um trem subindo a serra.', 'Você chegou ao fim da jornada. Que orgulho, violoncelista!']], g: ['train', 'Trenzinho do Caipira'] },
+  ],
+  boccherini: [
+    { t: 'Pai e filho', at: 'Lucca, 1743', bg: 'village', mood: 'happy', p: [
+      ['Luigi nasceu em Lucca, na Itália. O pai, Leopoldo, tocava violoncelo e contrabaixo, e foi o primeiro professor do filho.', 'Cresci ouvindo as cordas graves dentro de casa.'],
+      ['A família inteira era de artistas: músicos, dançarinos e escritores.', 'Uma casa cheia de arte, imagine só!']], g: ['house', 'Casa de Lucca'] },
+    { t: 'O primeiro concerto', at: 'Lucca, 1756', bg: 'church', mood: 'play', p: [
+      ['Aos 13 anos, Luigi já se apresentava em público como violoncelista.', 'O violoncelo era quase maior do que eu!'],
+      ['Ele também estudou em Roma, onde ouviu a música das grandes igrejas.', 'Ouvir muita música é parte do estudo.']], g: ['ticket', 'Ingresso do primeiro concerto'] },
+    { t: 'Pai e filho em Viena', at: 'Viena, 1757', bg: 'city', mood: 'happy', p: [
+      ['Luigi e o pai foram tocar na orquestra do teatro da corte, em Viena.', 'Tocar ao lado do meu pai foi a melhor escola.'],
+      ['Ele voltou a Viena outras vezes e foi ficando conhecido como solista.', 'Cada viagem, um degrau.']], g: ['map', 'Mapa de Viena'] },
+    { t: 'Sucesso em Paris', at: 'Paris, 1767', bg: 'hall', mood: 'wow', p: [
+      ['Em Paris, a música dele virou moda e começou a ser impressa e vendida.', 'Meus trios e quartetos viajavam por toda a Europa em papel.'],
+      ['O som do violoncelo dele, doce e cantado, encantava as plateias.', 'Toque como quem canta.']], g: ['letter', 'Partitura impressa'] },
+    { t: 'Rumo à Espanha', at: 'Madri, 1769', bg: 'palace', mood: 'happy', p: [
+      ['Boccherini foi para a Espanha e virou compositor e músico do infante Dom Luis, irmão do rei.', 'Morei em palácios no campo, longe da agitação da cidade.'],
+      ['Foi na Espanha que ele viveu o resto da vida.', 'Às vezes, a aventura leva a gente para longe de casa.']], g: ['crown', 'Coroa da Espanha'] },
+    { t: 'Dois violoncelos', at: 'Espanha, 1771', bg: 'study', mood: 'play', p: [
+      ['Boccherini escreveu mais de cem quintetos com dois violoncelos.', 'Assim eu podia tocar junto, e os violoncelos ganhavam o dobro de importância!'],
+      ['Nos quintetos, um violoncelo faz o baixo e o outro canta como solista.', 'Um no chão, outro no céu.']], g: ['violin', 'Violoncelo de Boccherini'] },
+    { t: 'Noite em Madri', at: 'Madri, 1780', bg: 'night', mood: 'wow', p: [
+      ['Numa peça chamada “Música noturna das ruas de Madri”, Boccherini imitou os sons da cidade à noite.', 'Tem os sinos, os cegos cantando, os soldados voltando para o quartel…'],
+      ['Os músicos até colocam o violoncelo no colo para tocar como um violão!', 'Que música mais divertida, não acha?']], g: ['bell', 'Sino de Madri'] },
+    { t: 'O minueto famoso', at: 'Madri, 1805', bg: 'theater', mood: 'happy', p: [
+      ['Um minueto de um dos quintetos dele ficou tão famoso que aparece até em filmes.', 'Talvez você já tenha ouvido sem saber que era meu!'],
+      ['Em 1927, os restos dele voltaram para Lucca, a cidade onde nasceu.', 'A jornada acabou onde começou. Bravo, violoncelista!']], g: ['star', 'Estrela de Boccherini'] },
+  ],
+  bottesini: [
+    { t: 'Uma família de música', at: 'Crema, 1821', bg: 'village', mood: 'happy', p: [
+      ['Giovanni nasceu em Crema, na Itália. O pai era clarinetista e compositor.', 'Comecei estudando violino, ainda pequeno.'],
+      ['Desde cedo ele tocava em igrejas e teatros da cidade.', 'Música em casa, música na rua, música em todo lugar.']], g: ['house', 'Casa de Crema'] },
+    { t: 'A vaga do contrabaixo', at: 'Milão, 1835', bg: 'church', mood: 'wow', p: [
+      ['Giovanni queria entrar no Conservatório de Milão, mas só sobravam vagas com bolsa para fagote e contrabaixo.', 'Escolhi o contrabaixo e aprendi em poucas semanas para a prova!'],
+      ['Ele passou, e o contrabaixo virou o instrumento da vida dele.', 'Às vezes o melhor caminho aparece por acaso.']], g: ['key', 'Chave do conservatório'] },
+    { t: 'Um contrabaixo de presente', at: 'Milão, 1839', bg: 'study', mood: 'happy', p: [
+      ['Ao terminar os estudos, Bottesini ganhou um prêmio em dinheiro.', 'Com ele comprei um contrabaixo antigo, feito por Testore, que me acompanhou a vida toda.'],
+      ['Era um instrumento um pouco menor, ótimo para tocar solos.', 'Cada instrumento tem a sua voz. Conheça a do seu.']], g: ['violin', 'O contrabaixo Testore'] },
+    { t: 'Rumo a Havana', at: 'Havana, 1846', bg: 'ship', mood: 'happy', p: [
+      ['Bottesini atravessou o mar até Cuba para ser o principal contrabaixista do teatro de Havana.', 'De lá, fiz concertos também nos Estados Unidos.'],
+      ['Ele começou a tocar como solista, coisa rara para um contrabaixista.', 'Contrabaixo também brilha na frente do palco!']], g: ['ship', 'Navio para Havana'] },
+    { t: 'O Paganini do contrabaixo', at: 'Londres, 1849', bg: 'hall', mood: 'wow', p: [
+      ['Em Londres e em toda a Europa, o público não acreditava no que ouvia: o contrabaixo cantava como um violino!', 'Passaram a me chamar de “o Paganini do contrabaixo”.'],
+      ['Para os solos, ele afinava as cordas um pouco mais agudas, com um som mais brilhante.', 'Truques de mestre!']], g: ['medal', 'Medalha de Londres'] },
+    { t: 'De batuta na mão', at: 'Paris, 1855', bg: 'theater', mood: 'play', p: [
+      ['Bottesini também virou regente e compositor de óperas. Dirigiu teatros em Paris e em outras cidades.', 'Do contrabaixo eu aprendi a sustentar a orquestra inteira.'],
+      ['Ele compôs o Grande Duo para violino e contrabaixo, em que os dois instrumentos brincam juntos.', 'Grave e agudo, lado a lado.']], g: ['baton', 'Batuta de regente'] },
+    { t: 'Aida no Egito', at: 'Cairo, 1871', bg: 'egypt', mood: 'wow', p: [
+      ['Verdi escolheu Bottesini para reger a estreia mundial da ópera “Aida”, no Cairo, no Egito.', 'Pirâmides, elefantes no palco e uma marcha triunfal!'],
+      ['Foi uma das noites mais importantes da história da ópera.', 'Um contrabaixista regendo a estreia de Verdi. Quem diria!']], g: ['pyramid', 'Pirâmide de Aida'] },
+    { t: 'Professor em Parma', at: 'Parma, 1889', bg: 'night', mood: 'happy', p: [
+      ['No fim da vida, Verdi o indicou para dirigir o Conservatório de Parma.', 'Ensinar os jovens foi a minha última aventura.'],
+      ['Hoje, os concertos dele são tocados por contrabaixistas do mundo todo.', 'Você chegou ao fim da jornada. Bravo, contrabaixista!']], g: ['star', 'Estrela de Bottesini'] },
+  ],
+  dragonetti: [
+    { t: 'O filho do barbeiro', at: 'Veneza, 1763', bg: 'canal', mood: 'happy', p: [
+      ['Domenico nasceu em Veneza. O pai era barbeiro e também músico.', 'Aprendi violão e violino quase sozinho, de tanto ouvir!'],
+      ['Mas foi um instrumento grandão que roubou o coração dele: o contrabaixo.', 'Grande por fora, cantor por dentro.']], g: ['gondola', 'Gôndola de Veneza'] },
+    { t: 'Mais rápido que o professor', at: 'Veneza, 1774', bg: 'study', mood: 'play', p: [
+      ['Domenico teve aulas com Michele Berini, o contrabaixista da Basílica de São Marcos.', 'Contam que, depois de pouco tempo, o professor disse que não tinha mais o que me ensinar!'],
+      ['Ainda adolescente, já era o principal contrabaixo da ópera.', 'Estudar com vontade acelera tudo.']], g: ['tuningfork', 'Diapasão de Veneza'] },
+    { t: 'São Marcos', at: 'Veneza, 1787', bg: 'church', mood: 'happy', p: [
+      ['Dragonetti entrou para a orquestra da Basílica de São Marcos, uma das mais importantes da Itália.', 'O som do contrabaixo enchia aquela igreja enorme!'],
+      ['A fama dele começou a correr pela Europa.', 'Notas graves também viajam longe.']], g: ['bell', 'Sino de São Marcos'] },
+    { t: 'Rumo a Londres', at: 'Londres, 1794', bg: 'ship', mood: 'wow', p: [
+      ['Dragonetti foi convidado para tocar no King’s Theatre, em Londres, e nunca mais saiu de lá.', 'Londres virou a minha casa por mais de cinquenta anos!'],
+      ['Ele tocava em óperas, concertos e festivais, sempre com seu contrabaixo enorme.', 'Uma mudança de país é uma bela aventura.']], g: ['ship', 'Navio para Londres'] },
+    { t: 'O abraço de Beethoven', at: 'Viena, 1799', bg: 'palace', mood: 'wow', p: [
+      ['Em Viena, Dragonetti tocou com Beethoven uma sonata para violoncelo, mas no contrabaixo!', 'Beethoven ficou tão empolgado que abraçou a mim e ao contrabaixo de uma vez só!'],
+      ['Depois disso, Beethoven passou a escrever partes mais ousadas para os contrabaixos.', 'Às vezes uma apresentação muda a história.']], g: ['letter', 'Partitura de Beethoven'] },
+    { t: 'Dupla de 52 anos', at: 'Londres, 1800', bg: 'hall', mood: 'play', p: [
+      ['Na orquestra, Dragonetti dividiu a estante com o violoncelista Robert Lindley por 52 anos!', 'Éramos inseparáveis. Um olhar bastava para tocarmos juntos.'],
+      ['A dupla ficou famosa em toda a Inglaterra.', 'Um bom parceiro de estante vale ouro.']], g: ['medal', 'Medalha da dupla'] },
+    { t: 'O colecionador', at: 'Londres, 1820', bg: 'study', mood: 'happy', p: [
+      ['Dragonetti era meio excêntrico: colecionava bonecas, quadros e instrumentos.', 'E eu tinha um cachorro que me acompanhava por toda parte!'],
+      ['Ele também era generoso e ajudava músicos jovens.', 'Cada pessoa tem suas manias. Isso é ótimo!']], g: ['dog', 'O cachorro fiel'] },
+    { t: 'O último festival', at: 'Bonn, 1845', bg: 'night', mood: 'happy', p: [
+      ['Aos 82 anos, Dragonetti ainda liderou os contrabaixos no festival em homenagem a Beethoven, em Bonn.', 'Contrabaixista não se aposenta, só afina de novo!'],
+      ['Ele deixou o seu contrabaixo para a Basílica de São Marcos, em Veneza.', 'Você completou a jornada comigo. Bravo, contrabaixista!']], g: ['star', 'Estrela de Dragonetti'] },
+  ],
+};
+/* lições concluídas (com estrela) para abrir cada capítulo */
+const STORY_AT = [0, 3, 6, 9, 12, 16, 20, 25];
+
+/* ===== cenários, 360×200 ===== */
+function scene(bg) {
+  const R = (x, y, w, h, f, r = 0) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${f}"/>`, C = (x, y, r, f) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${f}"/>`, P = (d, f, s, w) => `<path d="${d}" fill="${f}"${s ? ` stroke="${s}" stroke-width="${w}" stroke-linecap="round"` : ''}/>`;
+  const sky = (a, b) => `<defs><linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient></defs>` + R(0, 0, 360, 200, 'url(#sk)');
+  const cloud = (x, y, s = 1) => `<g transform="translate(${x} ${y}) scale(${s})" fill="#fff" opacity=".9">${C(0, 0, 12, '#fff')}${C(14, -6, 15, '#fff')}${C(30, 0, 12, '#fff')}${R(-10, 0, 50, 12, '#fff', 6)}</g>`;
+  const win = (x, y, c = '#fde6a8') => R(x, y, 9, 14, c, 4.5);
+  const house = (x, w, h, c, roof) => R(x, 200 - h, w, h, c) + P(`M${x - 4} ${200 - h}l${w / 2 + 4} -${h * .32}l${w / 2 + 4} ${h * .32}z`, roof) + win(x + w * .2, 210 - h * .7) + win(x + w * .62, 210 - h * .7);
+  const S = {
+    canal: () => sky('#9bd3f5', '#e8f6ff') + cloud(60, 40) + cloud(250, 28, .8) + [[0, 120, '#f2b880'], [70, 140, '#e98a6a'], [140, 110, '#f6d58e'], [215, 150, '#d97b66'], [290, 125, '#f2b880']].map(([x, h, c]) => R(x, 200 - h, 70, h - 40, c) + [0, 1, 2].map(i => win(x + 10 + i * 20, 200 - h + 18, '#fff3cf') + win(x + 10 + i * 20, 200 - h + 46, '#fff3cf')).join('')).join('') + R(0, 158, 360, 42, '#4fa6c9') + P('M0 170q15-5 30 0t30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0', 'none', '#8fd0e6', 3) + P('M220 172q50 12 100 0l-6 8q-44 8-88 0z', '#2c2533') + P('M312 166l12-14', 'none', '#2c2533', 3),
+    church: () => R(0, 0, 360, 200, '#f4e9d8') + [40, 140, 240].map(x => P(`M${x} 200V80a40 40 0 0 1 80 0v120z`, '#e8d6bb')).join('') + P('M160 30a20 20 0 0 1 40 0v60h-40z', '#7ec4e6') + P('M180 12v78M160 50h40', 'none', '#f4e9d8', 3) + C(180, 30, 6, '#f7c948') + R(0, 176, 360, 24, '#c9a97f'),
+    hall: () => R(0, 0, 360, 200, '#3b2a4a') + P('M0 0h90q-10 80 0 150H0z', '#b8323f') + P('M360 0h-90q10 80 0 150h90z', '#b8323f') + R(0, 0, 360, 16, '#8f2430') + R(60, 120, 240, 20, '#c88a4a') + [90, 180, 270].map(x => C(x, 40, 8, '#ffe39a') + C(x, 40, 16, '#ffe39a33')).join('') + Array.from({ length: 13 }, (_, i) => C(14 + i * 28, 186, 12, '#241a2e')).join(''),
+    study: () => R(0, 0, 360, 200, '#f6ecd9') + R(250, 26, 80, 60, '#a9d7f0', 4) + P('M290 26v60M250 56h80', 'none', '#f6ecd9', 4) + R(0, 150, 360, 50, '#b98552') + R(150, 120, 140, 12, '#8a5a30') + R(165, 104, 40, 18, '#fffdf5', 2) + R(210, 100, 40, 22, '#fffdf5', 2) + R(276, 92, 6, 28, '#fff') + P('M279 92q-4-8 0-14 4 6 0 14z', '#f7a531') + P('M168 110h34M168 115h28M213 106h34M213 112h30', 'none', '#b7a7c9', 1.5),
+    seasons: () => R(0, 0, 90, 200, '#bfe8b1') + R(90, 0, 90, 200, '#ffe28a') + R(180, 0, 90, 200, '#f6b27a') + R(270, 0, 90, 200, '#d5e8f7') + C(45, 50, 10, '#ff8fb1') + C(135, 50, 18, '#ffb703') + P('M210 60l12 12-12 12-12-12z', '#d9672f') + P('M315 40v30M300 55h30M304 44l22 22M326 44l-22 22', 'none', '#fff', 3) + R(0, 170, 360, 30, '#8bc77a'),
+    palace: () => sky('#bfe3f7', '#fff6e6') + cloud(40, 30, .8) + R(40, 70, 280, 130, '#f3e3c3') + P('M30 70h300l-150-40z', '#d9b886') + Array.from({ length: 7 }, (_, i) => R(58 + i * 38, 90, 12, 110, '#fffaf0') + win(54 + i * 38 + 6, 74, '#9fd0ea')).join('') + R(0, 190, 360, 10, '#9cc98b'),
+    night: () => sky('#1b1d4a', '#3e3f86') + C(290, 45, 22, '#fdf3c4') + C(299, 39, 20, '#2b2d6a') + Array.from({ length: 18 }, (_, i) => C((i * 73) % 350 + 5, (i * 37) % 110 + 8, i % 3 ? 1.6 : 2.4, '#fff')).join('') + [[0, 80], [60, 110], [130, 70], [190, 120], [260, 90], [320, 100]].map(([x, h]) => R(x, 200 - h, 62, h, '#26244f') + win(x + 14, 220 - h, '#ffd76a') + win(x + 38, 236 - h, '#ffd76a')).join(''),
+    harbor: () => sky('#8fd1f2', '#e6f6ff') + cloud(80, 34) + R(0, 140, 360, 60, '#3f97c4') + P('M40 140h120l-14 22H54z', '#7a4a2a') + P('M100 60v80M100 64l44 56h-44zM100 70l-36 50h36z', '#fff', '#5b3a1e', 2) + R(250, 90, 110, 50, '#e6b98a') + win(266, 104) + win(296, 104) + win(326, 104) + P('M0 160q20-6 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0', 'none', '#9fd8ef', 3),
+    village: () => sky('#a8dcf6', '#f2fbff') + cloud(70, 36) + cloud(270, 50, .7) + P('M0 150q90-60 180 0t180 0v50H0z', '#8fca6b') + P('M0 170q120-40 240 0t240 0v30H0z', '#6db55a') + house(40, 54, 58, '#f6e2c0', '#c8553d') + house(250, 60, 66, '#f1d0a8', '#a94438') + R(160, 110, 18, 60, '#f6e2c0') + P('M156 110l13-30 13 30z', '#5d6c8a'),
+    city: () => sky('#ffd9b0', '#fff3e3') + [[0, 110, '#c97e65'], [55, 140, '#e0a37c'], [110, 95, '#d48d6e'], [250, 130, '#c97e65'], [300, 100, '#e0a37c']].map(([x, h, c]) => R(x, 200 - h, 55, h, c) + win(x + 10, 220 - h) + win(x + 34, 220 - h) + win(x + 10, 250 - h) + win(x + 34, 250 - h)).join('') + R(170, 60, 50, 140, '#a9604b') + P('M165 60l30-34 30 34z', '#5d4a6e') + C(195, 90, 10, '#fff8e8') + R(0, 176, 360, 24, '#8a7a8f') + P('M120 176q75-44 150 0', 'none', '#6e6176', 8),
+    train: () => sky('#b8e2f7', '#effaff') + cloud(230, 30) + R(0, 168, 360, 32, '#8d8295') + P('M0 172h360M0 186h360', 'none', '#5f566a', 3) + R(60, 110, 150, 52, '#2f6f5e', 8) + R(170, 84, 40, 30, '#2f6f5e', 4) + R(80, 92, 20, 22, '#2f6f5e') + R(214, 128, 30, 34, '#c8443a', 4) + [90, 140, 190].map(x => C(x, 164, 14, '#2b2533') + C(x, 164, 5, '#c9c2d2')).join('') + C(88, 70, 12, '#e4e1ea') + C(76, 50, 16, '#eeecf2') + C(96, 34, 20, '#f6f5f8') + win(180, 92, '#fff3cf'),
+    ship: () => sky('#8ecff2', '#e9f7ff') + cloud(50, 30) + cloud(280, 44, .7) + R(0, 140, 360, 60, '#2f7fb5') + P('M110 140h150l-20 26H132z', '#6c3f26') + R(150, 50, 6, 90, '#5b3a1e') + R(206, 64, 6, 76, '#5b3a1e') + P('M156 54q40 30 0 76zM212 68q34 26 0 64z', '#fffaf0') + P('M0 160q20-6 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0', 'none', '#7cc2e6', 3) + P('M40 90q8-6 16 0 8-6 16 0', 'none', '#4a4a6a', 2),
+    theater: () => R(0, 0, 360, 200, '#2a1f3a') + R(30, 20, 300, 130, '#151022', 6) + P('M30 20h90q-12 70 0 130H30z', '#c23b48') + P('M330 20h-90q12 70 0 130h90z', '#c23b48') + C(180, 70, 40, '#ffe39a44') + C(180, 70, 22, '#ffe39a88') + R(30, 150, 300, 14, '#c88a4a') + Array.from({ length: 13 }, (_, i) => C(14 + i * 28, 188, 12, '#120c1c')).join(''),
+    rio: () => sky('#7fd0f2', '#eafaff') + cloud(70, 30, .8) + P('M220 150q10-110 52-108 30 2 34 108z', '#4c8a5a') + P('M150 150q8-50 30-50 18 0 26 50z', '#5f9c66') + R(0, 150, 360, 50, '#f3d79a') + R(0, 140, 360, 14, '#3fa2c9') + P('M40 150q2-40 6-60M46 90q-20 0-26 10M46 90q20-4 28 6M46 90q-6-16-20-18M46 90q10-14 24-12', 'none', '#3a7a3e', 4) + P('M320 150q2-36 6-54M326 96q-18 0-24 10M326 96q18-4 26 6M326 96q-6-14-18-16', 'none', '#3a7a3e', 4),
+    jungle: () => R(0, 0, 360, 200, '#c9efc0') + [[0, '#3c8a4a'], [70, '#4f9e57'], [150, '#2f7a40'], [230, '#4f9e57'], [300, '#3c8a4a']].map(([x, c]) => P(`M${x} 200V60q30-30 60 0v140z`, c)).join('') + R(0, 160, 360, 40, '#5fb0c9') + P('M0 172q30-6 60 0t60 0 60 0 60 0 60 0 60 0', 'none', '#9fd8ef', 3) + C(300, 40, 6, '#f2542d') + C(60, 30, 5, '#f7c948'),
+    stadium: () => sky('#8fd3f4', '#e8f7ff') + P('M0 70q180-50 360 0v130H0z', '#a3a1b8') + Array.from({ length: 4 }, (_, r) => Array.from({ length: 24 }, (_, i) => C(8 + i * 15 + (r % 2) * 7, 86 + r * 16, 5, ['#f2542d', '#f7c948', '#2a9d8f', '#3a86ff', '#ff8fb1'][(i + r) % 5])).join('')).join('') + R(0, 160, 360, 40, '#6fbf5a') + P('M90 180h180', 'none', '#fff', 3),
+    egypt: () => sky('#ffcf8a', '#fff1d6') + C(280, 50, 22, '#fff4c2') + P('M40 170l70-90 70 90z', '#e2b35f') + P('M150 170l55-70 55 70z', '#d7a24c') + P('M110 80l70 90h-70z', '#c99343') + R(0, 168, 360, 32, '#f0cf8c') + P('M290 168v-30q12-10 24 0v30', 'none', '#6e4a2c', 3),
+  };
+  return `<svg class="scn" viewBox="0 0 360 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${(S[bg] || S.night)()}</svg>`;
+}
+/* lembranças da mochila, 48×48 */
+const GIFT = {
+  gondola: '<path d="M6 30q18 10 36 0l-3 5q-15 7-30 0z" fill="#2c2533"/><path d="M38 28l4-14" stroke="#2c2533" stroke-width="2.500" stroke-linecap="round"/><path d="M4 38q10-4 20 0t20 0" stroke="#4fa6c9" stroke-width="3" fill="none" stroke-linecap="round"/>',
+  bell: '<path d="M24 8c-8 0-12 7-12 15v8l-4 5h32l-4-5v-8c0-8-4-15-12-15z" fill="#f2b632"/><circle cx="24" cy="39" r="4" fill="#c98a12"/>',
+  key: '<circle cx="16" cy="24" r="8" fill="none" stroke="#e0a21f" stroke-width="5"/><path d="M24 24h18M36 24v7M42 24v6" stroke="#e0a21f" stroke-width="5" stroke-linecap="round"/>',
+  quill: '<path d="M38 6C22 10 14 24 12 38l4 2c4-10 10-18 20-24z" fill="#9b6bd6"/><path d="M12 38l-4 6" stroke="#3a3550" stroke-width="3" stroke-linecap="round"/>',
+  sun: '<circle cx="24" cy="24" r="9" fill="#ffb703"/><path d="M24 5v6M24 37v6M5 24h6M37 24h6M10 10l4 4M34 34l4 4M38 10l-4 4M10 38l4-4" stroke="#ffb703" stroke-width="3.500" stroke-linecap="round"/>',
+  mask: '<path d="M6 16q18-8 36 0-2 16-12 18-6 2-6-4 0 6-6 4-10-2-12-18z" fill="#e8484f"/><ellipse cx="16" cy="21" rx="4" ry="3" fill="#fff"/><ellipse cx="32" cy="21" rx="4" ry="3" fill="#fff"/>',
+  letter: '<rect x="8" y="6" width="32" height="38" rx="3" fill="#fffaf0" stroke="#c9b99f" stroke-width="2"/><path d="M14 16h20M14 22h20M14 28h20M14 34h12" stroke="#8d86a0" stroke-width="2"/><circle cx="31" cy="33" r="3" fill="#3a3550"/><path d="M34 33V22" stroke="#3a3550" stroke-width="2"/>',
+  star: '<path d="M24 4l6 13 14 2-10 10 3 14-13-7-13 7 3-14L4 19l14-2z" fill="#ffc21a" stroke="#d99a00" stroke-width="2" stroke-linejoin="round"/>',
+  ship: '<path d="M6 32h36l-6 9H12z" fill="#7a4a2a"/><path d="M24 6v26M24 8l14 20H24zM24 12l-10 16h10z" fill="#fff" stroke="#5b3a1e" stroke-width="1.500"/>',
+  ticket: '<path d="M6 14h36v7a3 3 0 0 0 0 6v7H6v-7a3 3 0 0 0 0-6z" fill="#ff8fb1"/><path d="M18 14v20" stroke="#fff" stroke-width="2" stroke-dasharray="3 3"/><path d="M26 22h10M26 27h7" stroke="#fff" stroke-width="2.500"/>',
+  tuningfork: '<path d="M18 6v16a6 6 0 0 0 12 0V6" fill="none" stroke="#8d97ad" stroke-width="4" stroke-linecap="round"/><path d="M24 28v16" stroke="#8d97ad" stroke-width="4" stroke-linecap="round"/>',
+  crown: '<path d="M6 36l3-22 9 10 6-14 6 14 9-10 3 22z" fill="#f7c948" stroke="#d99a00" stroke-width="2" stroke-linejoin="round"/><circle cx="24" cy="29" r="3" fill="#e8484f"/>',
+  scroll: '<rect x="12" y="8" width="24" height="32" fill="#fff3d6"/><circle cx="12" cy="10" r="4" fill="#d9b886"/><circle cx="36" cy="38" r="4" fill="#d9b886"/><path d="M17 16h14M17 22h14M17 28h10" stroke="#a6896a" stroke-width="2"/>',
+  moon: '<path d="M30 6a18 18 0 1 0 12 30A15 15 0 0 1 30 6z" fill="#fde68a"/><circle cx="12" cy="12" r="2" fill="#fde68a"/>',
+  medal: '<path d="M16 4h6l2 12-6 2zM32 4h-6l-2 12 6 2z" fill="#3a86ff"/><circle cx="24" cy="30" r="12" fill="#f7c948" stroke="#d99a00" stroke-width="2"/><path d="M24 23l2 5h5l-4 3 1.500 5L24 33l-4.500 3 1.500-5-4-3h5z" fill="#fff"/>',
+  violin: '<g transform="translate(14 2) scale(.7)">' + '<path d="M20 25c-5-1-10 1-10 7 0 4 3 5 3 8s-5 4-5 11c0 6 5 9 12 9s12-3 12-9c0-7-5-8-5-11s3-4 3-8c0-6-5-8-10-7z" fill="#b5652b"/><path d="M18.300 8h3.400v33h-3.400z" fill="#5a2e14"/><path d="M20 1.500a3.600 3.600 0 1 1-2.600 6" stroke="#5a2e14" stroke-width="2.600" fill="none"/></g>',
+  house: '<path d="M8 22L24 8l16 14v20H8z" fill="#f6e2c0"/><path d="M4 24L24 6l20 18" stroke="#c8553d" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="20" y="30" width="8" height="12" fill="#a46b3c"/>',
+  bridge: '<path d="M4 34q20-22 40 0" stroke="#a9604b" stroke-width="5" fill="none"/><path d="M4 34h40" stroke="#a9604b" stroke-width="4"/><path d="M4 42q10-4 20 0t20 0" stroke="#4fa6c9" stroke-width="3" fill="none"/>',
+  train: '<rect x="6" y="16" width="26" height="18" rx="4" fill="#2f6f5e"/><rect x="26" y="10" width="10" height="24" rx="2" fill="#2f6f5e"/><rect x="34" y="22" width="8" height="12" rx="2" fill="#c8443a"/><circle cx="14" cy="36" r="5" fill="#2b2533"/><circle cx="30" cy="36" r="5" fill="#2b2533"/><circle cx="12" cy="10" r="4" fill="#d6d2de"/>',
+  map: '<path d="M6 10l11-4 14 4 11-4v32l-11 4-14-4-11 4z" fill="#f6e2c0" stroke="#c9a97f" stroke-width="2" stroke-linejoin="round"/><path d="M12 30q8-14 14-4t12-10" stroke="#e8484f" stroke-width="2.500" fill="none" stroke-dasharray="3 3"/>',
+  bird: '<ellipse cx="22" cy="28" rx="13" ry="10" fill="#4a4e8a"/><circle cx="33" cy="19" r="7" fill="#4a4e8a"/><path d="M39 19l6 2-6 2z" fill="#f7c948"/><circle cx="34" cy="18" r="1.600" fill="#fff"/><path d="M10 26l-6-4 2 8z" fill="#4a4e8a"/>',
+  guitar: '<path d="M28 6l10 10-8 4-6-6z" fill="#5a2e14"/><path d="M27 15l-8 8" stroke="#5a2e14" stroke-width="3"/><circle cx="16" cy="32" r="11" fill="#d08a3c"/><circle cx="16" cy="32" r="3.500" fill="#3a2414"/>',
+  leaf: '<path d="M8 40C8 18 22 8 42 6c0 20-12 34-34 34z" fill="#4f9e57"/><path d="M8 40L34 14" stroke="#2f6f3a" stroke-width="2"/>',
+  shoe: '<path d="M6 30q2-10 12-10l8 6q10 2 16 6v6H6z" fill="#c8553d"/><path d="M6 38h36" stroke="#7a2f22" stroke-width="3"/>',
+  baton: '<path d="M8 40L40 8" stroke="#fffaf0" stroke-width="3" stroke-linecap="round"/><path d="M8 40l6-6" stroke="#8a5a30" stroke-width="6" stroke-linecap="round"/><path d="M36 6l2 4 4 1-3 3 1 4-4-2-4 2 1-4-3-3 4-1z" fill="#f7c948"/>',
+  pyramid: '<path d="M4 40L24 10l20 30z" fill="#e2b35f"/><path d="M24 10l20 30H24z" fill="#c99343"/>',
+  dog: '<ellipse cx="22" cy="30" rx="13" ry="8" fill="#b98552"/><circle cx="35" cy="22" r="7" fill="#b98552"/><path d="M33 16l-4-6 7 3z" fill="#7a5530"/><circle cx="37" cy="21" r="1.500" fill="#2b2533"/><path d="M12 36v6M30 36v6M9 26l-5-5" stroke="#b98552" stroke-width="3.500" stroke-linecap="round"/>',
+};
+const gift = k => `<svg viewBox="0 0 48 48" aria-hidden="true">${GIFT[k] || GIFT.star}</svg>`;
 
 /* ===== Motor de áudio: contexto, microfone, relógio e calibração ===== */
 const AE = (() => {
@@ -981,7 +1299,7 @@ const Score = (() => {
       if (X(sg.at) > w + 60 || X(sg.at + sg.to - sg.from) < -60) continue;
       for (let b = sg.from + 4; b <= sg.to; b += 4) { const x = X(o + b) - ppb * .32; if (x < -20 || x > w + 20) continue; if (b === sg.to) (L.once ? finalBar : repeatEnd)(g, x, yb, sp); else barline(g, x, yb, sp); }
       if (sg.letter) letter(g, sg.letter, X(sg.at) - ppb * .05, yb - sp * 8.9, sp * .95, I.k);
-      if (sg.of > 1) { g.fillStyle = I.k; g.font = `800 ${sp}px Nunito`; g.textAlign = 'left'; g.fillText(`${sg.pass + 1}ª vez`, X(sg.at) + (sg.letter ? sp * 1.4 : -ppb * .2), yb - sp * 8.6); }
+      if (sg.of > 1) { g.fillStyle = I.k; g.font = `800 ${sp}px Nunito`; g.textAlign = sg.letter ? 'left' : 'right'; g.fillText(`${sg.pass + 1}ª vez`, sg.letter ? X(sg.at) + sp * 1.4 : X(sg.at) - ppb * .45, yb - sp * 8.6); }
       L.rests.filter(inS).forEach(q => { const x = q.d === 2 ? X(o + q.b + .12) : X(o + q.b + 2) - ppb * .32; if (x > -40 && x < w + 40) (q.d === 2 ? halfRest : rest)(g, x, yb, sp); });
       L.stars.filter(b => inS({ b })).forEach(b => { const x = X(o + b) - ppb * .32; if (x > 0 && x < w) star(g, x, yb, sp, 0, I.c); });
       L.notes.filter(inS).forEach((q, i) => {
@@ -1026,7 +1344,7 @@ const Score = (() => {
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
 const KEY = 'cordas-soltas-v1';
-const S = Object.assign({ inst: 'viola', first: true, prog: {}, xp: 0, streak: 0, last: '', rtl: { spk: null, ph: null }, vis: 0, level: 'easy', a4: 440, vNote: .8, vClick: .7, names: false, fing: true, phones: false, rep: true, part: 'A', mode: 'listen', view: 'scroll', tempo: 60 }, (() => { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { return {}; } })());
+const S = Object.assign({ inst: 'viola', first: true, prog: {}, xp: 0, streak: 0, last: '', rtl: { spk: null, ph: null }, vis: 0, level: 'easy', a4: 440, vNote: .8, vClick: .7, names: false, fing: true, phones: false, rep: true, part: 'A', mode: 'listen', view: 'scroll', tempo: 60, guide: {}, read: {} }, (() => { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { return {}; } })());
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { } };
 const prog = () => S.prog[S.inst] || (S.prog[S.inst] = {});
 const rtlKey = () => S.phones ? 'ph' : 'spk';
@@ -1042,6 +1360,8 @@ const ICON = {
   x: '<svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"><path d="M4 4l14 14M18 4L4 18"/></svg>',
   vf: '<svg viewBox="0 0 22 22" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round"><path d="M3 4h16M3 8h16M3 14h16M3 18h16"/></svg>',
   vs: '<svg viewBox="0 0 22 22" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"><path d="M2 11h17M14 6l5 5-5 5"/></svg>',
+  map: '<svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7l7-3 8 3 7-3v17l-7 3-8-3-7 3z"/><path d="M10 4v17M18 7v17"/></svg>',
+  lock: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>',
   ear: '<svg viewBox="0 0 40 40" fill="currentColor"><path d="M20 5C11 5 5 12 5 21v9a5 5 0 0 0 5 5h3a2 2 0 0 0 2-2V23a2 2 0 0 0-2-2h-3c0-6 4-11 10-11s10 5 10 11h-3a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h3a5 5 0 0 0 5-5v-9C35 12 29 5 20 5z"/></svg>',
   metro: '<svg viewBox="0 0 40 40" fill="currentColor"><path d="M15 4h10l8 30a2.4 2.4 0 0 1-2.400 3H9.400A2.400 2.400 0 0 1 7 34z"/><path d="M19 28 31 8" stroke="#fff" stroke-width="3.500" stroke-linecap="round"/><circle cx="26.500" cy="15.500" r="3.600" fill="#fff"/></svg>',
 };
@@ -1052,7 +1372,7 @@ const fiddle = (id, col, dark) => {
   return `<svg viewBox="0 0 40 60" aria-hidden="true"><g transform="translate(20 ${58 - (pin ? 5 : 1)}) scale(${k * 1.02}) translate(-20 -62)">${fiddleG(id, col, dark)}</g></svg>`;
 };
 const ROM = ['I', 'II', 'III', 'IV'];
-const badge = () => composer(PAIR[S.inst][0], 'happy', true);
+const badge = () => composer(guideOf(), 'happy', true);
 const lessonBpm = () => S.tempo; // um andamento só, lembrado de uma lição para outra
 const LF = n => lessonFor(LESSONS[n - 1], S.inst, S.part);
 
@@ -1061,7 +1381,7 @@ let page = 'path', cleanup = null;
 function theme() { const I = INST[S.inst], r = document.documentElement.style; r.setProperty('--c', I.c); r.setProperty('--k', I.k); r.setProperty('--soft', I.soft); }
 function shell() {
   document.body.innerHTML = `<div id="app"><nav id="nav" aria-label="Principal"><div class="brand">${badge()}<span>Cordas<br>Soltas</span></div>
-    <button data-p="path">${ICON.path}Trilha</button><button data-p="tuner">${ICON.tuner}Afinador</button><button data-p="set">${ICON.set}Ajustes</button></nav>
+    <button data-p="path">${ICON.path}Trilha</button><button data-p="journey">${ICON.map}Jornada<i class="dot" hidden></i></button><button data-p="tuner">${ICON.tuner}Afinador</button><button data-p="set">${ICON.set}Ajustes</button></nav>
     <main id="main"></main><aside id="aside"></aside></div><div id="lesson" hidden></div>`;
   $$('#nav button').forEach(b => b.onclick = () => go(b.dataset.p));
 }
@@ -1069,7 +1389,7 @@ function go(p) {
   if (cleanup) { cleanup(); cleanup = null; }
   page = p; theme(); $('.brand svg').outerHTML = badge();
   $$('#nav button').forEach(b => { b.classList.toggle('on', b.dataset.p === p); b.setAttribute('aria-current', b.dataset.p === p ? 'page' : 'false'); });
-  ({ path: pgPath, tuner: pgTuner, set: pgSet })[p](); aside(); window.scrollTo(0, 0);
+  ({ path: pgPath, journey: pgJourney, tuner: pgTuner, set: pgSet })[p](); aside(); newDot(); window.scrollTo(0, 0);
 }
 function aside() {
   const tot = Object.values(prog()).reduce((a, b) => a + (b.stars || 0), 0), cal = S.rtl[rtlKey()];
@@ -1088,14 +1408,15 @@ function instPicker(cb) {
 function pgPath() {
   const m = $('#main'), P = prog(); m.innerHTML = '<div class="page"><h1 hidden>Trilha</h1></div>'; const pg = $('.page', m);
   pg.append(instPicker(() => go('path')));
+  const nw = unreadChapter(); if (nw >= 0) { const b = document.createElement('button'); b.className = 'newch'; b.innerHTML = `<span class="av">${composer(guideOf(), 'wow', true)}</span><span><small>Capítulo novo na jornada</small><b>${STORY[guideOf()][nw].t}</b></span><span class="btn sm">Ler</span>`; b.onclick = () => readChapter(guideOf(), nw); pg.append(b); }
   let next = LESSONS.find(l => !(P[l.n] && P[l.n].stars)); next = next ? next.n : 0;
   UNITS.forEach((u, ui) => {
     const ls = LESSONS.filter(l => l.u === ui), w = innerWidth < 500 ? 46 : 74;
     const off = ls.map((_, i) => Math.round(Math.sin((i + (ui % 2 ? 2.5 : .5)) * 1.15) * w));
-    const who = PAIR[S.inst][ui % 2], sec = document.createElement('section'); sec.innerHTML = `<div class="unit"><div><small>Unidade ${ui + 1}</small><h2>${ui === 5 ? 'Corda ' + NOTE_PT[INST[S.inst].strings.includes('C') ? 'C' : 'E'] : u}</h2></div><button class="btn sm" data-g>Guia</button></div>
+    const who = guideOf(), sec = document.createElement('section'); sec.innerHTML = `<div class="unit"><div><small>Unidade ${ui + 1}</small><h2>${ui === 5 ? 'Corda ' + NOTE_PT[INST[S.inst].strings.includes('C') ? 'C' : 'E'] : u}</h2></div><button class="btn sm" data-g>Guia</button></div>
     <div class="path">${ls.map((l, i) => { const r = P[l.n] || {}, st = r.stars || 0; return `<button class="node ${st === 3 ? 'gold' : st ? 'done' : ''} ${l.n === next ? 'next' : ''}" style="--x:${off[i]}px" data-n="${l.n}" aria-label="Lição ${l.n}: ${LF(l.n).t}, ${st} de 3 estrelas">${l.n === next ? '<span class="go">COMEÇAR</span>' : ''}<span class="disc num">${l.n}</span><span class="lbl">${LF(l.n).t}</span><span class="stars">${stars(st)}</span></button>`; }).join('')}
-    <button class="mascot" style="${off[off.length - 1] > 0 ? 'left' : 'right'}:0;bottom:10px" data-w="${who}" aria-label="Conhecer ${COMPOSERS[who].name}">${composer(who, ['happy', 'play', 'happy', 'wow'][ui % 4])}<span>${COMPOSERS[who].name}</span></button></div>`;
-    pg.append(sec); $('[data-g]', sec).onclick = guide; $('.mascot', sec).onclick = () => card(who);
+    <button class="mascot" style="${off[off.length - 1] > 0 ? 'left' : 'right'}:0;bottom:10px" data-w="${who}" aria-label="Jornada de ${COMPOSERS[who].name}">${composer(who, ['happy', 'play', 'happy', 'wow'][ui % 4])}<span>${COMPOSERS[who].name}</span></button></div>`;
+    pg.append(sec); $('[data-g]', sec).onclick = guide; $('.mascot', sec).onclick = () => go('journey');
   });
   $$('.node', m).forEach(b => b.onclick = () => openLesson(LF(b.dataset.n)));
 }
@@ -1192,7 +1513,7 @@ function quizView(L) {
     });
   };
   const end = () => {
-    const n = L.notes.length, st = good === n ? 3 : good >= n - 2 ? 2 : good >= n / 2 ? 1 : 0, P = prog(), old = P[L.n] || {}; P[L.n] = { stars: Math.max(old.stars || 0, st), best: Math.max(old.best || 0, Math.round(good / n * 100)) }; touch(st ? 5 + st * 5 : 2);
+    const before = doneCount(), n = L.notes.length, st = good === n ? 3 : good >= n - 2 ? 2 : good >= n / 2 ? 1 : 0, P = prog(), old = P[L.n] || {}; P[L.n] = { stars: Math.max(old.stars || 0, st), best: Math.max(old.best || 0, Math.round(good / n * 100)) }; touch(st ? 5 + st * 5 : 2); setTimeout(() => announce(before), 1300);
     const nx = LESSONS[L.n] && LF(L.n + 1); window.onresize = null;
     $('#lb').innerHTML = `<div class="res"><div class="m">${hero(st === 3 ? 'wow' : st ? 'happy' : 'sad')}</div><div style="display:grid;gap:8px"><h1>${st === 3 ? 'Excelente!' : st ? 'Muito bem!' : 'Vamos de novo'}</h1><div class="big" role="img" aria-label="${st} de 3 estrelas">${stars(st)}</div><p class="mute num">${good} de ${n} na primeira tentativa.</p></div></div>`;
     $('#dr').className = 'drawer resd'; $('#dr > div').innerHTML = `<button class="btn sec" id="ag">Jogar de novo</button><div class="row">${nx ? '<button class="btn ok" id="nx">Próxima lição</button>' : '<button class="btn" id="hm">Trilha</button>'}</div>`;
@@ -1285,8 +1606,8 @@ function finish(R) {
   const n = res.length, pts = Math.round(res.reduce((a, r) => a + r.pts, 0) / n), st = pts >= 90 ? 3 : pts >= 75 ? 2 : pts >= 55 ? 1 : 0;
   const pOk = Math.round(res.filter(r => r.pitch === 'ok').length / n * 100), tOk = Math.round(res.filter(r => r.pitch !== 'miss' && r.pitch !== 'wrong' && r.time === 'ok').length / n * 100), miss = res.filter(r => r.v === 'miss').length;
   const cents = DSP.median(res.map(r => r.cents).filter(c => !isNaN(c) && Math.abs(c) < 130)), bias = R.sc.bias();
-  const spread = DSP.median(R.sc.errs.map(e => Math.abs(e - bias))), P = prog(), old = P[L.n] || {}; P[L.n] = { stars: Math.max(old.stars || 0, st), best: Math.max(old.best || 0, pts) };
-  const xp = st ? 5 + st * 5 : 2; touch(xp);
+  const before = doneCount(), spread = DSP.median(R.sc.errs.map(e => Math.abs(e - bias))), P = prog(), old = P[L.n] || {}; P[L.n] = { stars: Math.max(old.stars || 0, st), best: Math.max(old.best || 0, pts) };
+  const xp = st ? 5 + st * 5 : 2; touch(xp); setTimeout(() => announce(before), 1300);
   const all = miss === n, head = all ? 'Não ouvi nada' : st === 3 ? 'Excelente!' : st === 2 ? 'Muito bem!' : st === 1 ? 'Quase lá!' : 'Vamos de novo';
   let tip = '';
   if (all) tip = R.peak < -62 ? 'O som chegou muito fraco. Aproxime o microfone ou aumente o volume de entrada no sistema.' : 'O app não reconheceu as notas. Confira o instrumento escolhido e a afinação.';
@@ -1403,10 +1724,54 @@ function calModal(after) {
   home();
 }
 
+/* ---- jornada ---- */
+const doneCount = (inst = S.inst) => Object.values(S.prog[inst] || {}).filter(x => x.stars > 0).length;
+const openChapters = () => STORY_AT.filter(t => doneCount() >= t).length;
+const readList = who => S.read[who] || (S.read[who] = []);
+function unreadChapter() { const who = guideOf(), n = openChapters(); for (let i = 0; i < n; i++) if (!readList(who).includes(i)) return i; return -1; }
+function newDot() { const d = $('#nav [data-p="journey"] .dot'); if (d) d.hidden = unreadChapter() < 0; }
+function pickGuide(first) {
+  const two = PAIR[S.inst], M = modal(`<h2 style="text-align:center">Escolha seu guia</h2><p class="mute" style="text-align:center">Ele vai contar a própria história, um capítulo a cada poucas lições.</p><div class="guides">${two.map(w => `<button class="gd ${guideOf() === w ? 'on' : ''}" data-w="${w}"><span class="gi">${composer(w, 'happy')}</span><b>${COMPOSERS[w].name}</b><span>${COMPOSERS[w].tag}</span></button>`).join('')}</div>${first ? '' : '<button class="btn sec" data-x>Cancelar</button>'}`, { lock: first });
+  $$('.gd', M.el).forEach(b => b.onclick = () => { const ch = guideOf() !== b.dataset.w; S.guide[S.inst] = b.dataset.w; save(); M.close(); if (first) { S.first = false; save(); go('path'); readChapter(b.dataset.w, 0, () => calModal()); } else { go(page); if (ch) toast(`Agora seu guia é ${COMPOSERS[b.dataset.w].name}.`); } });
+}
+function announce(before) {
+  const after = doneCount(), k = STORY_AT.findIndex(t => t > before && t <= after); newDot();
+  if (k < 0 || $('.ov')) return; const who = guideOf(), C = STORY[who][k];
+  const M = modal(`<div class="unlock"><div class="burst"></div><div class="m">${composer(who, 'wow')}</div></div><p class="eyebrow">Capítulo ${k + 1} desbloqueado</p><h2 style="text-align:center">${C.t}</h2><p class="mute" style="text-align:center">${COMPOSERS[who].name} tem uma história nova para você.</p><div class="row"><button class="btn sec" data-x>Depois</button><button class="btn ok" id="rn">Ler agora</button></div>`);
+  $('#rn').onclick = () => { M.close(); readChapter(who, k); };
+}
+function readChapter(who, k, then) {
+  const C = STORY[who][k], pages = C.p.length; let i = 0;
+  const M = modal('<div class="story" id="sy"></div>', { close: () => { go(page === 'journey' ? 'journey' : page); then && then(); } });
+  M.el.querySelector('.modal').classList.add('wide');
+  const draw = () => {
+    const last = i === pages, sy = $('#sy', M.el);
+    sy.innerHTML = `<div class="sy-top"><span class="eyebrow">Capítulo ${k + 1} de 8 · ${C.at}</span><button class="x" data-x aria-label="Fechar">${ICON.x}</button></div>
+    <div class="stage">${scene(C.bg)}${last ? `<div class="giftpop">${gift(C.g[0])}</div>` : `<div class="who">${composer(who, i ? 'play' : C.mood)}</div><div class="say">${C.p[i][1]}</div>`}</div>
+    ${last ? `<h2>Lembrança conquistada!</h2><p class="mute">${C.g[1]} foi para a sua mochila.${k < 7 ? ` O próximo capítulo abre com ${STORY_AT[k + 1]} lições concluídas.` : ' Você completou a jornada inteira!'}</p>` : `<h2>${C.t}</h2><p class="narr">${C.p[i][0]}</p>`}
+    <div class="sy-nav"><div class="pdots">${Array.from({ length: pages + 1 }, (_, j) => `<i class="${j === i ? 'on' : ''}"></i>`).join('')}</div><div class="row">${i ? '<button class="btn sec" id="pb">Voltar</button>' : ''}<button class="btn ${last ? 'ok' : ''}" id="nb">${last ? 'Guardar na mochila' : 'Continuar'}</button></div></div>`;
+    $$('[data-x]', sy).forEach(b => b.onclick = M.close);
+    if ($('#pb', sy)) $('#pb', sy).onclick = () => { i--; draw(); };
+    $('#nb', sy).onclick = () => { if (last) { if (!readList(who).includes(k)) readList(who).push(k); save(); M.close(); } else { i++; draw(); } };
+    $('#nb', sy).focus();
+  };
+  draw();
+}
+function pgJourney() {
+  const m = $('#main'), who = guideOf(), C = COMPOSERS[who], open = openChapters(), done = doneCount(), rd = readList(who);
+  m.innerHTML = `<div class="page"><div class="jhead"><div class="jav">${composer(who, 'happy')}</div><div><p class="eyebrow">A jornada de</p><h1>${C.name}</h1><p class="mute">${C.tag} <span class="num">${C.years}</span></p><button class="btn sec sm" id="sw">Trocar de guia</button></div></div>
+  <div class="jbar"><div class="bar"><i style="width:${Math.round(rd.filter(x => x < open).length / 8 * 100)}%"></i></div><span class="num mute small">${rd.filter(x => x < open).length} de 8 capítulos lidos</span></div>
+  <div class="jmap">${STORY[who].map((c, k) => { const ok = k < open, read = rd.includes(k), need = STORY_AT[k] - done; return `<button class="stop ${ok ? (read ? 'read' : 'new') : 'lock'}" data-k="${k}" style="--x:${[0, 60, 20, -50, -10, 55, 15, -40][k]}px" ${ok ? '' : 'aria-disabled="true"'}><span class="pin">${ok ? (read ? gift(c.g[0]) : '<b>!</b>') : ICON.lock}</span><span class="txt"><small>Capítulo ${k + 1} · ${c.at}</small><b>${ok ? c.t : '???'}</b><span>${ok ? (read ? 'Ler de novo' : 'Novo! Toque para ler') : `Faltam ${need} ${need === 1 ? 'lição' : 'lições'}`}</span></span></button>`; }).join('')}</div>
+  <h2>Mochila de lembranças</h2><div class="bag">${STORY[who].map((c, k) => rd.includes(k) && k < open ? `<div class="it">${gift(c.g[0])}<span>${c.g[1]}</span></div>` : `<div class="it empty"><span class="q">?</span><span>Capítulo ${k + 1}</span></div>`).join('')}</div></div>`;
+  $('.page', m).insertBefore(instPicker(() => go('journey')), $('.jhead', m));
+  $('#sw').onclick = () => pickGuide(false);
+  $$('.stop', m).forEach(b => b.onclick = () => { const k = +b.dataset.k; if (k < open) readChapter(who, k); else toast(`Conclua mais ${STORY_AT[k] - done} ${STORY_AT[k] - done === 1 ? 'lição' : 'lições'} para abrir este capítulo.`); });
+}
+
 /* ---- início ---- */
 function welcome() {
   const M = modal(`<div class="m">${hero('happy')}</div><h2 style="text-align:center" id="wn"></h2><p class="mute" style="text-align:center">São 25 lições com cordas soltas. Qual é o seu instrumento?</p><div id="wi"></div><button class="btn" id="wg">Continuar</button>`, { lock: true });
-  const hi = () => { $('.m', M.el).innerHTML = hero('happy'); $('#wn').textContent = COMPOSERS[PAIR[S.inst][0]].say; }; hi(); $('#wi').append(instPicker(hi)); $('#wg').onclick = () => { S.first = false; save(); M.close(); go('path'); calModal(); };
+  const hi = () => { $('.m', M.el).innerHTML = hero('happy'); $('#wn').textContent = COMPOSERS[PAIR[S.inst][0]].say; }; hi(); $('#wi').append(instPicker(hi)); $('#wg').onclick = () => { M.close(); pickGuide(true); };
 }
 shell(); theme(); go('path'); if (S.first) welcome();
 if (document.fonts) document.fonts.load('800 16px Nunito').then(() => { });
@@ -1420,6 +1785,6 @@ if (navigator.mediaDevices && navigator.mediaDevices.addEventListener) navigator
   if (!AE.ctx || devs === null) return; const now = await devList(); if (now === null || devs === null || now === devs) return;
   const L = run && run.L; if (L) setupView(L); AE.dropMic(); devs = null; toast('O dispositivo de áudio mudou. Confira os fones e calibre de novo.');
 });
-window.__cs = { S, LF, get run() { return run; }, AE, DSP, start, LESSONS };
+window.__cs = { S, LF, finish: R => finish(R), readChapter, announce, doneCount, get run() { return run; }, AE, DSP, start, LESSONS };
 
 </script><script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{})</script></body></html>
